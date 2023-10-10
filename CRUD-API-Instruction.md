@@ -2,13 +2,14 @@
 
 Use Java and Spring to build the following CRUD API
 
-<h3 id="my-heading-id">My Heading</h3>
+<ul>
+  <li id="node-js">NodeJS - NestJS Setup: https://docs.nestjs.com/first-steps</li>
+  <li>Spring Setup: https://spring.io/quickstart</li>
+  <li>Everything can just be stored in memory (If the CRUD API is shutdown, tasks will be lost)</li>
+</ul>
 
 
-- [anchor](NodeJS) - NestJS Setup: https://docs.nestjs.com/first-steps
-
-- Spring Setup: https://spring.io/quickstart
-- Everything can just be stored in memory (If the CRUD API is shutdown, tasks will be lost)
+### API Structure
 
 The Todo App CRUD API is a set of endpoints that allow users to perform CRUD (Create, Read, Update, Delete) operations on todo items in the Todo App. 
 
