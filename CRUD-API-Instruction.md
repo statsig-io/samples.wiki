@@ -5,7 +5,7 @@ Use **'Java and Spring'** or **'NodeJS and NextJS'** to build the following CRUD
 <ul>
   <li id="node-js">NodeJS - NestJS Setup: https://docs.nestjs.com/first-steps</li>
   <li>Spring Setup: https://spring.io/quickstart</li>
-  <li>Everything can just be stored in memory (If the CRUD API is shutdown, tasks will be lost)</li>
+  <li>Everything can just be stored in memory (If the CRUD API is shutdown, tasks will be lost, this is ok)</li>
 </ul>
 
 
