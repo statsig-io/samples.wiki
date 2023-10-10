@@ -1,6 +1,6 @@
 # Todo App CRUD API
 
-Use **'Java and Spring'** or **'NodeJS and NextJS'** to build the following CRUD API
+Use **'Java and Spring'** or **'NodeJS and NestJS'** to build the following CRUD API
 
 <ul>
   <li id="node-js">NodeJS - NestJS Setup: https://docs.nestjs.com/first-steps</li>
