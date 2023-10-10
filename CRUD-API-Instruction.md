@@ -2,6 +2,8 @@
 
 Use Java and Spring to build the following CRUD API
 
+- [anchor](NodeJS) - NestJS Setup: https://docs.nestjs.com/first-steps
+
 - Spring Setup: https://spring.io/quickstart
 - Everything can just be stored in memory (If the CRUD API is shutdown, tasks will be lost)
 
